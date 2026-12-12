@@ -176,8 +176,40 @@ const PROJECTS = [
   }
 ];
 
+/* Photos and videos shown under an experience or achievement.
+   Keys match data-media="..." in index.html. An empty list shows nothing.
+   Each item is one of:
+     { type: "image",   src: "assets/file.jpg", alt: "What it shows", caption: "optional" }
+     { type: "video",   src: "assets/file.mp4", caption: "optional" }              (self-hosted)
+     { type: "youtube", id: "VIDEO_ID", title: "What it shows", caption: "optional" } */
+const MEDIA = {
+  moss: [],
+  hackathon: []
+};
+
 (function () {
   "use strict";
+
+  /* ---- Media galleries ---- */
+  function esc(t) {
+    return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  document.querySelectorAll("[data-media]").forEach(function (box) {
+    var items = MEDIA[box.getAttribute("data-media")] || [];
+    box.innerHTML = items.map(function (m) {
+      var cap = m.caption ? "<figcaption>" + esc(m.caption) + "</figcaption>" : "";
+      if (m.type === "youtube") {
+        return '<figure class="media-item media-video"><div class="video-wrap"><iframe src="https://www.youtube.com/embed/' +
+          encodeURIComponent(m.id) + '" title="' + esc(m.title) + '" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>' + cap + "</figure>";
+      }
+      if (m.type === "video") {
+        return '<figure class="media-item media-video"><video src="' + esc(m.src) + '" controls playsinline preload="metadata"></video>' + cap + "</figure>";
+      }
+      return '<figure class="media-item"><img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" loading="lazy">' + cap + "</figure>";
+    }).join("");
+  });
 
   /* ---- Project cards ---- */
   var grid = document.getElementById("projectGrid");
