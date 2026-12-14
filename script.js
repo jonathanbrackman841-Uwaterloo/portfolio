@@ -180,13 +180,14 @@ const PROJECTS = [
   "use strict";
 
   /* ---- Job details (click a job to see what I did) ---- */
-  document.querySelectorAll(".timeline-card").forEach(function (card) {
+  document.querySelectorAll(".timeline-card, .edu-card.is-expandable").forEach(function (card) {
     var btn = card.querySelector(".timeline-toggle");
     var more = card.querySelector(".timeline-more");
     if (!btn || !more) return;
     function setOpen(open) {
       btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.textContent = open ? "Hide details" : "What I did";
+      if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+      btn.textContent = open ? "Hide details" : btn.dataset.label;
       more.hidden = !open;
     }
     btn.addEventListener("click", function (e) {

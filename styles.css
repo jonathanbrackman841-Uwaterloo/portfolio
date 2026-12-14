@@ -174,7 +174,13 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
 .timeline-bullets { color: var(--text-muted); font-size: 0.96rem; padding-left: 20px; margin-top: 10px; }
 .timeline-bullets li { margin-bottom: 6px; }
 .timeline-bullets li:last-child { margin-bottom: 0; }
-.timeline-card { cursor: pointer; }
+.timeline-card, .edu-card.is-expandable { cursor: pointer; }
+.edu-card.is-expandable:hover { border-color: var(--accent); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35); }
+.media-item.media-hero { max-width: 300px; margin-top: 18px; }
+.media-item.media-hero img { aspect-ratio: auto; object-fit: contain; background: #fff; }
+.media-gallery.media-small { grid-template-columns: repeat(auto-fill, minmax(200px, 280px)); }
+.media-gallery.media-small .media-item.media-video { grid-column: auto; }
+.media-gallery.media-small .media-item.media-video video { aspect-ratio: 32 / 21; }
 .timeline-toggle {
   margin-top: 12px; padding: 0; background: none; border: 0; cursor: pointer;
   color: var(--accent); font: inherit; font-weight: 600; font-size: 0.9rem;

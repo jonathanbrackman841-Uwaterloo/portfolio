@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 
@@ -66,7 +66,7 @@
               <p class="timeline-date">September 2026 &mdash; Present</p>
               <h3>Mechanical Engineer</h3>
               <p class="timeline-org">Moss Robotics</p>
-              <p class="timeline-desc">Leading the next hardware iteration of Moss' outdoor AI perception robot for farm crop detection.</p>
+              <p class="timeline-desc">Leading the next hardware iteration of Moss' AI perception robot for outdoor environments.</p>
               <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-moss">What I did</button>
               <div class="timeline-more" id="job-moss" hidden>
                 <ul class="timeline-bullets">
@@ -163,18 +163,23 @@
     <section class="section section-alt" id="achievements">
       <div class="container">
         <p class="section-kicker reveal">Achievements</p>
-        <h2 class="section-title reveal">Wins along the way.</h2>
-        <div class="edu-card reveal">
+        <h2 class="section-title reveal">Hackathon win.</h2>
+        <div class="edu-card is-expandable reveal">
           <div class="edu-main">
-            <h3>Integrated Drone Gimbal &mdash; Hackathon Win</h3>
-            <p class="edu-desc">Worked with a team of co-op students to develop a lightweight (&le;200&nbsp;g) integrated drone camera gimbal with two degrees of freedom, giving clear views to drone payloads without visual technologies. First group of co-op students to win the company-wide hackathon &mdash; secured a $1,000 cash prize, with the company looking to develop the project into a future product. The build integrated into drone software with tracking mode, wind correction, and drop mode.</p>
-            <div class="media-gallery">
-              <figure class="media-item"><img src="assets/hackathon/gimbal-1.jpg" alt="Two-axis servo gimbal holding a camera module, mounted under a drone" loading="lazy"><figcaption>The finished gimbal mounted under the drone.</figcaption></figure>
-              <figure class="media-item"><img src="assets/hackathon/gimbal-2.jpg" alt="Drone on a workbench with the gimbal fitted, surrounded by tools and wiring" loading="lazy"><figcaption>Fitting the gimbal to the drone on the bench.</figcaption></figure>
-              <figure class="media-item"><img src="assets/hackathon/gimbal-3.jpg" alt="Team members coding on a laptop and testing the gimbal by hand" loading="lazy"><figcaption>Coding and testing during the hackathon.</figcaption></figure>
-              <figure class="media-item"><img src="assets/hackathon/gimbal-4.jpg" alt="3D-printed servo gimbal mounted on the side of the drone" loading="lazy"><figcaption>The 3D-printed servo gimbal on the drone.</figcaption></figure>
-              <figure class="media-item"><img src="assets/hackathon/gimbal-5.jpg" alt="Close view of the gimbal and its servos on the drone" loading="lazy"><figcaption>Another view of the gimbal mount.</figcaption></figure>
-              <figure class="media-item media-video"><video src="assets/hackathon/gimbal-tilt.mp4" poster="assets/hackathon/gimbal-tilt-poster.jpg" controls muted loop playsinline preload="metadata" aria-label="The gimbal tilting its camera down and back up on the bench"></video><figcaption>The gimbal tilting the camera down and back up on the bench.</figcaption></figure>
+            <h3>Integrated Drone Gimbal</h3>
+            <p class="edu-desc">A lightweight two-axis drone camera gimbal that won the company-wide hackathon at Teledyne FLIR.</p>
+            <figure class="media-item media-hero"><img src="assets/hackathon/gimbal-1.jpg" alt="Two-axis servo gimbal holding a camera module, mounted under a drone" loading="lazy"></figure>
+            <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="win-hackathon">More details</button>
+            <div class="timeline-more" id="win-hackathon" hidden>
+              <ul class="timeline-bullets">
+                <li>Worked with a team of co-op students to develop a lightweight (&le;200&nbsp;g) integrated drone camera gimbal with two degrees of freedom, giving clear views to drone payloads without visual technologies.</li>
+                <li>First group of co-op students to win the company-wide hackathon. Secured a $1,000 cash prize, with the company looking to develop the project into a future product.</li>
+                <li>Integrated the build into the drone software, with tracking mode, wind correction and drop mode.</li>
+              </ul>
+              <div class="media-gallery media-small">
+                <figure class="media-item"><img src="assets/hackathon/gimbal-2.jpg" alt="Drone on a workbench with the gimbal fitted, surrounded by tools and wiring" loading="lazy"><figcaption>Fitting the gimbal to the drone on the bench.</figcaption></figure>
+                <figure class="media-item media-video"><video src="assets/hackathon/gimbal-tilt.mp4" poster="assets/hackathon/gimbal-tilt-poster.jpg" controls muted loop playsinline preload="none" aria-label="The gimbal tilting its camera down and back up on the bench"></video><figcaption>The gimbal tilting the camera down and back up on the bench.</figcaption></figure>
+              </div>
             </div>
           </div>
           <p class="edu-date">Dec 2025</p>
@@ -239,6 +244,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
