@@ -176,12 +176,6 @@ const PROJECTS = [
   }
 ];
 
-/* Photos and videos shown under an experience or achievement.
-   Keys match data-media="..." in index.html. An empty list shows nothing.
-   Each item is one of:
-     { type: "image",   src: "assets/file.jpg", alt: "What it shows", caption: "optional" }
-     { type: "video",   src: "assets/file.mp4", caption: "optional" }              (self-hosted)
-     { type: "youtube", id: "VIDEO_ID", title: "What it shows", caption: "optional" } */
 (function () {
   "use strict";
 
