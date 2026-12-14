@@ -176,8 +176,48 @@ const PROJECTS = [
   }
 ];
 
+/* Photos and videos shown under an experience or achievement.
+   Keys match data-media="..." in index.html. An empty list shows nothing.
+   Each item is one of:
+     { type: "image",   src: "assets/file.jpg", alt: "What it shows", caption: "optional" }
+     { type: "video",   src: "assets/file.mp4", caption: "optional" }              (self-hosted)
+     { type: "youtube", id: "VIDEO_ID", title: "What it shows", caption: "optional" } */
+const MEDIA = {
+  moss: [
+    { type: "image", src: "assets/moss/moss-robot.jpg", alt: "Moss field robot sensor unit with a lidar on top, on a workbench", caption: "The Moss field robot sensor unit on the bench." }
+  ],
+  hackathon: [
+    { type: "image", src: "assets/hackathon/gimbal-1.jpg", alt: "Two-axis servo gimbal holding a camera module, mounted under a drone", caption: "The finished gimbal mounted under the drone." },
+    { type: "image", src: "assets/hackathon/gimbal-2.jpg", alt: "Drone on a workbench with the gimbal fitted, surrounded by tools and wiring", caption: "Fitting the gimbal to the drone on the bench." },
+    { type: "image", src: "assets/hackathon/gimbal-3.jpg", alt: "Team members coding on a laptop and testing the gimbal by hand", caption: "Coding and testing during the hackathon." },
+    { type: "image", src: "assets/hackathon/gimbal-4.jpg", alt: "3D-printed servo gimbal mounted on the side of the drone", caption: "The 3D-printed servo gimbal on the drone." },
+    { type: "image", src: "assets/hackathon/gimbal-5.jpg", alt: "Close view of the gimbal and its servos on the drone", caption: "Another view of the gimbal mount." }
+  ]
+};
+
 (function () {
   "use strict";
+
+  /* ---- Media galleries ---- */
+  function esc(t) {
+    return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  document.querySelectorAll("[data-media]").forEach(function (box) {
+    var items = MEDIA[box.getAttribute("data-media")] || [];
+    box.innerHTML = items.map(function (m) {
+      var cap = m.caption ? "<figcaption>" + esc(m.caption) + "</figcaption>" : "";
+      if (m.type === "youtube") {
+        return '<figure class="media-item media-video"><div class="video-wrap"><iframe src="https://www.youtube.com/embed/' +
+          encodeURIComponent(m.id) + '" title="' + esc(m.title) + '" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>' + cap + "</figure>";
+      }
+      if (m.type === "video") {
+        return '<figure class="media-item media-video"><video src="' + esc(m.src) + '" controls playsinline preload="metadata"></video>' + cap + "</figure>";
+      }
+      return '<figure class="media-item"><img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" loading="lazy">' + cap + "</figure>";
+    }).join("");
+  });
 
   /* ---- Project cards ---- */
   var grid = document.getElementById("projectGrid");

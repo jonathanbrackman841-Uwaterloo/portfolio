@@ -171,6 +171,25 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
 .timeline-card h3 { font-size: 1.25rem; margin-bottom: 2px; }
 .timeline-org { color: var(--text-muted); font-weight: 600; margin-bottom: 10px; }
 .timeline-desc { color: var(--text-muted); font-size: 0.96rem; }
+.timeline-bullets { color: var(--text-muted); font-size: 0.96rem; padding-left: 20px; margin-top: 10px; }
+.timeline-bullets li { margin-bottom: 6px; }
+.timeline-bullets li:last-child { margin-bottom: 0; }
+
+/* ---------- Media gallery (images + video) ---------- */
+.media-gallery {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px; margin-top: 18px;
+}
+.media-gallery:empty { display: none; }
+.media-item { margin: 0; }
+.media-item img, .media-item video {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 12px; border: 1px solid var(--border); background: #000;
+}
+.media-item.media-video { grid-column: 1 / -1; }
+.media-item.media-video video { aspect-ratio: 16 / 9; object-fit: contain; }
+.media-item .video-wrap { margin: 0; }
+.media-item figcaption { color: var(--text-muted); font-size: 0.85rem; margin-top: 6px; }
 
 /* ---------- Projects ---------- */
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin-top: 16px; }
