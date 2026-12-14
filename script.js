@@ -219,6 +219,26 @@ const MEDIA = {
     }).join("");
   });
 
+  /* ---- Job details (click a job to see what I did) ---- */
+  document.querySelectorAll(".timeline-card").forEach(function (card) {
+    var btn = card.querySelector(".timeline-toggle");
+    var more = card.querySelector(".timeline-more");
+    if (!btn || !more) return;
+    function setOpen(open) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Hide details" : "What I did";
+      more.hidden = !open;
+    }
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(more.hidden);
+    });
+    card.addEventListener("click", function (e) {
+      if (more.contains(e.target) || (window.getSelection && String(window.getSelection()))) return;
+      setOpen(more.hidden);
+    });
+  });
+
   /* ---- Project cards ---- */
   var grid = document.getElementById("projectGrid");
   PROJECTS.forEach(function (p, i) {
