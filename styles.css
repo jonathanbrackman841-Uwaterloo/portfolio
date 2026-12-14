@@ -174,6 +174,17 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
 .timeline-bullets { color: var(--text-muted); font-size: 0.96rem; padding-left: 20px; margin-top: 10px; }
 .timeline-bullets li { margin-bottom: 6px; }
 .timeline-bullets li:last-child { margin-bottom: 0; }
+.timeline-card { cursor: pointer; }
+.timeline-toggle {
+  margin-top: 12px; padding: 0; background: none; border: 0; cursor: pointer;
+  color: var(--accent); font: inherit; font-weight: 600; font-size: 0.9rem;
+}
+.timeline-toggle::after { content: " \2193"; display: inline-block; transition: transform 0.2s; }
+.timeline-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+.timeline-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.timeline-more { margin-top: 4px; cursor: auto; animation: moreIn 0.25s ease-out; }
+.timeline-more[hidden] { display: none; }
+@keyframes moreIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Media gallery (images + video) ---------- */
 .media-gallery {
@@ -187,7 +198,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
   border-radius: 12px; border: 1px solid var(--border); background: #000;
 }
 .media-item.media-video { grid-column: 1 / -1; }
-.media-item.media-video video { aspect-ratio: 16 / 9; object-fit: contain; }
+.media-item.media-video video { aspect-ratio: 32 / 21; object-fit: contain; }
 .media-item .video-wrap { margin: 0; }
 .media-item figcaption { color: var(--text-muted); font-size: 0.85rem; margin-top: 6px; }
 
@@ -261,6 +272,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 32px; margin-top: 40px; display: flex; justify-content: space-between; gap: 24px; align-items: flex-start;
 }
+.edu-main { flex: 1; min-width: 0; }
 .edu-card h3 { font-size: 1.4rem; margin-bottom: 4px; }
 .edu-degree { color: var(--accent); font-weight: 600; margin-bottom: 12px; }
 .edu-desc { color: var(--text-muted); }

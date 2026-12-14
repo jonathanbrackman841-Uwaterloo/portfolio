@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
 
@@ -67,12 +67,17 @@
               <h3>Mechanical Engineer</h3>
               <p class="timeline-org">Moss Robotics</p>
               <p class="timeline-desc">Leading the next hardware iteration of Moss' outdoor AI perception robot for farm crop detection.</p>
-              <ul class="timeline-bullets">
-                <li>Led the second-generation hardware redesign of a field-robot sensor kit, ranking 60 field-reported issues and driving fixes to sealing, impact resistance, vibration qualification and the flash module from prototype through customer shipments.</li>
-                <li>Developed MIL-STD-810H vibration test profiles from field accelerometer data, compressing one year of field use into a 13.8-hour test per axis, and built a pressure-decay leak test that traced enclosure leaks to seals and fastener torque and screened units to under 200&nbsp;Pa/min before customer shipments.</li>
-                <li>Diagnosed a standoff push-through failure in tip-over testing using energy methods, FEA and recorded impact data, then designed the backing and blocker plate fix now standard in the production build.</li>
-              </ul>
-              <div class="media-gallery" data-media="moss"></div>
+              <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-moss">What I did</button>
+              <div class="timeline-more" id="job-moss" hidden>
+                <ul class="timeline-bullets">
+                  <li>Led the second-generation hardware redesign of a field-robot sensor kit, ranking 60 field-reported issues and driving fixes to sealing, impact resistance, vibration qualification and the flash module from prototype through customer shipments.</li>
+                  <li>Developed MIL-STD-810H vibration test profiles from field accelerometer data, compressing one year of field use into a 13.8-hour test per axis, and built a pressure-decay leak test that traced enclosure leaks to seals and fastener torque and screened units to under 200&nbsp;Pa/min before customer shipments.</li>
+                  <li>Diagnosed a standoff push-through failure in tip-over testing using energy methods, FEA and recorded impact data, then designed the backing and blocker plate fix now standard in the production build.</li>
+                </ul>
+                <div class="media-gallery">
+                  <figure class="media-item"><img src="assets/moss/moss-robot.jpg" alt="Moss field robot sensor unit with a lidar on top, on a workbench" loading="lazy"><figcaption>The Moss field robot sensor unit on the bench.</figcaption></figure>
+                </div>
+              </div>
             </div>
           </li>
           <li class="timeline-item reveal">
@@ -82,6 +87,14 @@
               <h3>Mechanical Engineer</h3>
               <p class="timeline-org">Neuralink</p>
               <p class="timeline-desc">Mechanical engineer on the brain interfaces team, worked on improving the brain array microfabrication process.</p>
+              <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-neuralink">What I did</button>
+              <div class="timeline-more" id="job-neuralink" hidden>
+                <ul class="timeline-bullets">
+                  <li>Automated a step in Neuralink&rsquo;s brain-array microfabrication process, eliminating manual handling and improving array yield.</li>
+                  <li>Took a new array transfer method from R&amp;D concept to a manufacturable production process using first-principles design thinking.</li>
+                  <li>Collaborated cross-functionally with process, hardware and manufacturing engineers to rapidly prototype and deploy fabrication solutions in a fast-paced R&amp;D environment.</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="timeline-item reveal">
@@ -91,6 +104,14 @@
               <h3>Mechanical Engineer</h3>
               <p class="timeline-org">Teledyne FLIR</p>
               <p class="timeline-desc">Mechanical engineer building and flying drones.</p>
+              <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-flir">What I did</button>
+              <div class="timeline-more" id="job-flir" hidden>
+                <ul class="timeline-bullets">
+                  <li>Led a design project for the power supply cooling unit on an autonomous drone launch and recovery system. Used top-down design and GD&amp;T skills to create readable welding and manufacturing drawings.</li>
+                  <li>Led a $40,000 antenna positioning design fix for a drone side radio pack that was already in-market. Used DFA and DFM skills and leadership to ensure a quick turnaround and deliver the fix to customers within 2 weeks.</li>
+                  <li>Used 3D printing and design skills to collaborate with software and hardware engineers to develop several prototypes for autonomous drone projects, including lidar detection systems and actuator covers.</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="timeline-item reveal">
@@ -100,6 +121,14 @@
               <h3>Mechanical Designer</h3>
               <p class="timeline-org">Steelhaus Technologies</p>
               <p class="timeline-desc">Oil and gas manufacturing and engineering.</p>
+              <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-steelhaus">What I did</button>
+              <div class="timeline-more" id="job-steelhaus" hidden>
+                <ul class="timeline-bullets">
+                  <li>Led multiple $10,000+ manufacturing projects from concept to execution, coordinating with a team of welders and machinists to ensure timely delivery and adherence to quality standards.</li>
+                  <li>Applied Six Sigma principles and data analysis skills to run a statistical tolerance analysis on high-volume manufacturing processes, using Power BI and Excel.</li>
+                  <li>Resolved complex shop-floor challenges by troubleshooting fitment issues and fabrication bottlenecks in real time, ensuring smooth assembly and minimal downtime during production.</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="timeline-item reveal">
@@ -109,6 +138,13 @@
               <h3>Mechanical Engineering Associate</h3>
               <p class="timeline-org">Sheartak Tools</p>
               <p class="timeline-desc">Woodworking tooling and web design.</p>
+              <button type="button" class="timeline-toggle" aria-expanded="false" aria-controls="job-sheartak">What I did</button>
+              <div class="timeline-more" id="job-sheartak" hidden>
+                <ul class="timeline-bullets">
+                  <li>Transformed initial measurements into 3D models and precise 2D engineering drawings for custom CNC router bits and spiral cutterheads using SOLIDWORKS.</li>
+                  <li>Upgraded Shopify and OpenCart websites, boosting monthly sales by $5,000 through product improvements and SEO.</li>
+                </ul>
+              </div>
             </div>
           </li>
         </ol>
@@ -132,7 +168,14 @@
           <div class="edu-main">
             <h3>Integrated Drone Gimbal &mdash; Hackathon Win</h3>
             <p class="edu-desc">Worked with a team of co-op students to develop a lightweight (&le;200&nbsp;g) integrated drone camera gimbal with two degrees of freedom, giving clear views to drone payloads without visual technologies. First group of co-op students to win the company-wide hackathon &mdash; secured a $1,000 cash prize, with the company looking to develop the project into a future product. The build integrated into drone software with tracking mode, wind correction, and drop mode.</p>
-            <div class="media-gallery" data-media="hackathon"></div>
+            <div class="media-gallery">
+              <figure class="media-item"><img src="assets/hackathon/gimbal-1.jpg" alt="Two-axis servo gimbal holding a camera module, mounted under a drone" loading="lazy"><figcaption>The finished gimbal mounted under the drone.</figcaption></figure>
+              <figure class="media-item"><img src="assets/hackathon/gimbal-2.jpg" alt="Drone on a workbench with the gimbal fitted, surrounded by tools and wiring" loading="lazy"><figcaption>Fitting the gimbal to the drone on the bench.</figcaption></figure>
+              <figure class="media-item"><img src="assets/hackathon/gimbal-3.jpg" alt="Team members coding on a laptop and testing the gimbal by hand" loading="lazy"><figcaption>Coding and testing during the hackathon.</figcaption></figure>
+              <figure class="media-item"><img src="assets/hackathon/gimbal-4.jpg" alt="3D-printed servo gimbal mounted on the side of the drone" loading="lazy"><figcaption>The 3D-printed servo gimbal on the drone.</figcaption></figure>
+              <figure class="media-item"><img src="assets/hackathon/gimbal-5.jpg" alt="Close view of the gimbal and its servos on the drone" loading="lazy"><figcaption>Another view of the gimbal mount.</figcaption></figure>
+              <figure class="media-item media-video"><video src="assets/hackathon/gimbal-tilt.mp4" poster="assets/hackathon/gimbal-tilt-poster.jpg" controls muted loop playsinline preload="metadata" aria-label="The gimbal tilting its camera down and back up on the bench"></video><figcaption>The gimbal tilting the camera down and back up on the bench.</figcaption></figure>
+            </div>
           </div>
           <p class="edu-date">Dec 2025</p>
         </div>
@@ -196,6 +239,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
