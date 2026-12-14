@@ -198,7 +198,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
   border-radius: 12px; border: 1px solid var(--border); background: #000;
 }
 .media-item.media-video { grid-column: 1 / -1; }
-.media-item.media-video video { aspect-ratio: 16 / 9; object-fit: contain; }
+.media-item.media-video video { aspect-ratio: 32 / 21; object-fit: contain; }
 .media-item .video-wrap { margin: 0; }
 .media-item figcaption { color: var(--text-muted); font-size: 0.85rem; margin-top: 6px; }
 
@@ -272,6 +272,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; }
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 32px; margin-top: 40px; display: flex; justify-content: space-between; gap: 24px; align-items: flex-start;
 }
+.edu-main { flex: 1; min-width: 0; }
 .edu-card h3 { font-size: 1.4rem; margin-bottom: 4px; }
 .edu-degree { color: var(--accent); font-weight: 600; margin-bottom: 12px; }
 .edu-desc { color: var(--text-muted); }
